@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.thomasblc/skillsindex",
+  "description": "Search and score 11,000+ AI agent tools: MCP servers, Claude skills, GPT actions, IDE plugins.",
+  "repository": {
+    "url": "https://github.com/thomasblc/skillsindex-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "skillsindex-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

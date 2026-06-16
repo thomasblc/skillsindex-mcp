@@ -1,6 +1,6 @@
 {
   "name": "skillsindex-mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "mcpName": "io.github.thomasblc/skillsindex",
   "description": "MCP server for SkillsIndex — search, score, and submit AI agent tools (MCP servers, Claude skills, GPT actions, IDE plugins)",
   "type": "module",
